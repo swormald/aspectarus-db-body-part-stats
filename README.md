@@ -1,5 +1,5 @@
 # Body part stats
 
-[Aspectaris repo structure](https://github.com/swormald/aspectaris/blob/main/docs/repo-types.md#database-shard)
+[Aspectarus repo structure](https://github.com/swormald/aspectarus/blob/main/docs/repo-types.md#database-shard)
 
-Part of the Aspectaris body demo. The manifest describes the public entrypoints.
+Part of the Aspectarus body demo. The manifest describes the public entrypoints.
