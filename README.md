@@ -1,5 +1,12 @@
 # Body part stats
 
-[Aspectarus repo structure](https://github.com/swormald/aspectarus#repo-types)
+Synthetic sample metrics for the six parts of the simple body in
+[aspectarus-db-human-body](https://github.com/swormald/aspectarus-db-human-body).
+The numbers are made up and describe no real person or study.
 
-Part of the Aspectarus body demo. The manifest describes the public entrypoints.
+- `db/records.json`: one record per body part. `partId` is the part's id in the model.
+- `db/schemas/part-stats.v1.schema.json`: the `aspectarus.part-stats.v1` format.
+
+To add metrics, edit `db/records.json` and give each new record its own UUID.
+
+Part of [Aspectarus](https://github.com/swormald/aspectarus).

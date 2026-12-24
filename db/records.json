@@ -1,5 +1,6 @@
 [
   {
+    "id": "40c9600d-9d13-5326-afd3-e5c1a722d43f",
     "partId": "09564741-7c7f-5c6f-bb71-8d066da0de99",
     "label": "Head",
     "metrics": [
@@ -15,6 +16,7 @@
     ]
   },
   {
+    "id": "a2d14ec7-8a20-57d4-8b10-3baf6edff11f",
     "partId": "b98a9e7e-06ce-56ab-83b5-57a02b122566",
     "label": "Torso",
     "metrics": [
@@ -30,6 +32,7 @@
     ]
   },
   {
+    "id": "903c314d-24ae-5b35-9b8b-bf2427724ee9",
     "partId": "a258c282-2978-54e9-a6bf-6879f0a3bd79",
     "label": "Left arm",
     "metrics": [
@@ -45,6 +48,7 @@
     ]
   },
   {
+    "id": "57bdb576-ed58-5613-93bb-8c8efa8ca5cd",
     "partId": "e7a4ad42-d109-5d2e-b801-3890b8bd9aae",
     "label": "Right arm",
     "metrics": [
@@ -60,6 +64,7 @@
     ]
   },
   {
+    "id": "9fe82363-7fb1-57a8-8eb7-c7478d5477f2",
     "partId": "eaca59e2-b0c3-5bb1-86be-526bc66b6814",
     "label": "Left leg",
     "metrics": [
@@ -75,6 +80,7 @@
     ]
   },
   {
+    "id": "729b0187-c430-523b-bfb4-bb91ed921ec4",
     "partId": "2f16f42e-b8d9-5fb7-8ba2-baf328e96246",
     "label": "Right leg",
     "metrics": [

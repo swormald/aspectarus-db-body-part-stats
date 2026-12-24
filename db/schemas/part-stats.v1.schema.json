@@ -1,19 +1,26 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "aspectarus.part-stats.v1",
-  "description": "Metrics for one part of a 3D model. partId matches a part id in the model's parts index.",
+  "description": "Metrics for one part of a 3D model.",
   "type": "object",
   "required": [
+    "id",
     "partId",
     "label",
     "metrics"
   ],
   "properties": {
+    "id": {
+      "$ref": "#/$defs/uuid",
+      "description": "Permanent id of this record."
+    },
     "partId": {
-      "$ref": "#/$defs/uuid"
+      "$ref": "#/$defs/uuid",
+      "description": "Id of the part in an aspectarus.glb-model.v1 record."
     },
     "label": {
-      "$ref": "#/$defs/text"
+      "$ref": "#/$defs/text",
+      "description": "Name of the part."
     },
     "metrics": {
       "type": "array",
@@ -34,7 +41,8 @@
             "type": "string"
           }
         }
-      }
+      },
+      "description": "Values to show for the part, in display order."
     }
   },
   "$defs": {
