@@ -10,3 +10,7 @@ The numbers are made up and describe no real person or study.
 To add metrics, edit `db/records.json` and give each new record its own UUID.
 
 Part of [Aspectarus](https://github.com/swormald/aspectarus).
+
+## License
+
+[CC BY-SA 4.0](LICENSE). A repo that copies this data must use the same license.
